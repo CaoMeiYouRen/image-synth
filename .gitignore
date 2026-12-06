@@ -36,3 +36,8 @@ sessions
 dist
 temp
 example/output
+# coverage
+coverage
+
+# dependfix
+dependfix-reports/
